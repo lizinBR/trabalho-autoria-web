@@ -1,0 +1,140 @@
+.frame {
+  background: #fdfff6;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.frame .div {
+  background: #fdfff6;
+  overflow: hidden;
+  width: 1555px;
+  height: 1420px;
+  position: relative;
+}
+
+/* Elementos de menu */
+.navbar, .area-menu, .conteudo-menu {
+  position: absolute;
+  width: 1600px;
+  height: 100px;
+  top: 0;
+}
+.navbar { background: #fff98b; left: 0; }
+.area-menu, .conteudo-menu { background: #fbf9d2; }
+.conteudo-menu { left: 207px; }
+
+/* Formas arredondadas */
+[class*="rectangle"], .logomarca {
+  position: absolute;
+  border-radius: 50px;
+}
+[class*="rectangle"] { width: 50px; height: 52px; top: 24px; }
+.logomarca { width: 279px; height: 52px; top: 24px; left: 222px; background: #fff; }
+
+/* Texto padrão */
+[class*="text-wrapper"] {
+  position: absolute;
+  font-family: "Inter", Helvetica;
+  color: #000;
+  font-size: 36px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+.text-wrapper { top: 27px; left: 293px; font-weight: 600; font-style: italic; }
+.text-wrapper-2 { top: 27px; left: 521px; font-weight: 800; }
+.text-wrapper-3 { top: 27px; left: 589px; font-weight: 800; }
+.text-wrapper-4 { top: 27px; left: 717px; font-weight: 600; font-style: italic; }
+.text-wrapper-5 { top: 27px; left: 653px; font-weight: 600; font-style: italic; }
+
+/* Cores individuais */
+.rectangle { left: 514px; background: #ececec; }
+.rectangle-2 { left: 577px; background: #d9d9d9; }
+.rectangle-3 { left: 640px; background: #c8c8c8; }
+.rectangle-4 { left: 704px; background: #afafaf; }
+.rectangle-5 { width: 136px; left: 71px; background: #fffcfc; }
+
+/* Formas circulares */
+.ellipse {
+  position: absolute;
+  width: 40px; height: 40px; top: 30px; left: 80px;
+  background: #d9d9d9; border-radius: 50%;
+}
+
+/* Conteúdo principal */
+.overlap {
+  position: absolute;
+  width: 1000px; height: 1170px;
+  top: 100px; left: 222px;
+  background: #d0ceff; border-radius: 50px;
+}
+.overlap-group {
+  position: absolute;
+  width: 850px; height: 945px;
+  top: 188px; left: 67px;
+}
+.linha-do-tempo {
+  position: absolute;
+  width: 820px; height: 399px;
+  top: 1px; left: 4px;
+  background: #fffcfc; border-radius: 50px;
+}
+.p {
+  position: absolute;
+  width: 820px; top: 0; left: 30px;
+  font-family: "Inter", Helvetica;
+  font-size: 48px;
+}
+.dados-do-usuario {
+  position: absolute;
+  width: 824px; height: 487px;
+  top: 458px; left: 0;
+  object-fit: cover;
+}
+.text-wrapper-6 { top: 156px; left: 24px; font-weight: 700; }
+.text-wrapper-7 { width: 786px; top: 214px; left: 38px; font-weight: 400; }
+
+.div-wrapper {
+  position: absolute;
+  width: 820px; height: 100px;
+  top: 44px; left: 69px;
+  background: #fff; border-radius: 50px;
+}
+.text-wrapper-8 {
+  position: absolute;
+  width: 608px; top: 15px; left: 151px;
+  font-weight: 600; font-size: 40px;
+}
+
+/* Rodapé */
+.overlap-group-2 {
+  position: absolute;
+  width: 1459px; height: 170px;
+  top: 1270px; left: -19px;
+}
+.nova-postagem {
+  position: absolute;
+  width: 1440px; height: 150px;
+  background: #fff;
+}
+.text-wrapper-9, .text-wrapper-10, .text-wrapper-11 {
+  position: absolute;
+  font-size: 24px; font-weight: 400;
+}
+.text-wrapper-9 { width: 561px; top: 9px; left: 40px; }
+.text-wrapper-10 { width: 543px; top: 51px; left: 40px; }
+.text-wrapper-11 { width: 808px; top: 91px; left: 40px; }
+.img { position: absolute; width: 462px; height: 150px; top: 0; left: 997px; }
+
+.overlap-2 {
+  position: absolute;
+  width: 187px; height: 71px;
+  top: 1162px; left: 1237px;
+  background: #d9d9d9; border-radius: 50px;
+}
+.text-wrapper-12 {
+  top: 15px; left: 12px;
+  font-weight: 600; font-style: italic;
+  font-size: 32px;
+}
